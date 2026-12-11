@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-local-schedule"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Run Laravel Rust scheduled tasks at local wall-clock times in an IANA time zone, correctly across daylight-saving changes."
+license = "MIT"
+repository = "https://github.com/bravechamp/laravel-rust-local-schedule"
+readme = "README.md"
+keywords = ["laravel", "schedule", "cron", "timezone", "dst"]
+categories = ["date-and-time", "web-programming"]
+include = ["/src/**", "/tests/**", "/Cargo.toml", "/README.md", "/CHANGELOG.md", "/LICENSE"]
+
+[dependencies.laravel-rust]
+version = "0.3"
+default-features = false
