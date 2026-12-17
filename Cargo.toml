@@ -12,5 +12,5 @@ categories = ["date-and-time", "web-programming"]
 include = ["/src/**", "/tests/**", "/Cargo.toml", "/README.md", "/CHANGELOG.md", "/LICENSE"]
 
 [dependencies.laravel-rust]
-version = "0.3"
+version = "0.4"
 default-features = false
