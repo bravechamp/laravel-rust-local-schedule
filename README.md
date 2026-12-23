@@ -14,7 +14,7 @@ falls in the repeated hour. This crate handles both.
 
 ```toml
 [dependencies]
-laravel-rust = "0.4"
+laravel-rust = "0.5"
 laravel-rust-local-schedule = "0.1"
 ```
 
@@ -135,9 +135,9 @@ local midnight runs on the right day even though it starts on the previous UTC d
 
 | laravel-rust-local-schedule | laravel-rust |
 |-----------------------------|--------------|
-| 0.1                         | 0.4          |
+| 0.1                         | 0.5          |
 
-The minimum supported Rust version is 1.99, the same as laravel-rust 0.4.
+The minimum supported Rust version is 1.99, the same as laravel-rust 0.5.
 
 ## License
 

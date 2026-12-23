@@ -14,4 +14,4 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   wall-clock time in an IANA time zone, once per local day, across daylight-saving changes.
 - `LocalSchedule` and `Plan`: the time math as pure functions of explicit instants
   (`due_on`, `plan`, `expression`, `is_due`).
-- Support for laravel-rust 0.4.
+- Support for laravel-rust 0.5.
